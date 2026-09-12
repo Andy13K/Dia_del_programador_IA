@@ -177,6 +177,20 @@
                 <span class="flex-1 whitespace-nowrap">API REST v1</span>
                 <span class="text-[9px] bg-slate-800 text-slate-300 px-1.5 py-0.5 rounded border border-slate-700 flex-shrink-0">JSON</span>
             </a>
+
+            @can('manage-users')
+            <div class="px-3 pt-2.5 pb-1 text-[11px] font-bold uppercase tracking-wider text-slate-400 select-none">
+                Seguridad & Control
+            </div>
+
+            <!-- Gestión de Usuarios (RBAC) -->
+            <a href="{{ route('users.index') }}" 
+               class="flex items-center gap-3 px-3.5 py-2 rounded-xl text-[13px] font-semibold transition-all duration-200 hover:translate-x-1 group {{ request()->routeIs('users.*') ? 'bg-amber-500/15 text-amber-400 font-bold border-r-2 border-amber-400 shadow-sm' : 'text-slate-300 hover:bg-slate-800/70 hover:text-white' }}">
+                <i data-lucide="users" class="w-4 h-4 text-indigo-400 flex-shrink-0 group-hover:scale-110 transition-transform"></i>
+                <span class="flex-1 whitespace-nowrap">Usuarios & Roles</span>
+                <span class="text-[9px] bg-indigo-500/20 text-indigo-300 font-bold px-1.5 py-0.5 rounded border border-indigo-500/30 flex-shrink-0">RBAC</span>
+            </a>
+            @endcan
         </nav>
 
         <!-- Footer del Sidebar -->
@@ -478,6 +492,20 @@
                     <span class="text-[9px] bg-slate-800 text-slate-300 px-1.5 py-0.5 rounded border border-slate-700">JSON</span>
                 </a>
             </div>
+
+            @can('manage-users')
+            <!-- Administración de Usuarios -->
+            <div class="space-y-1">
+                <div class="px-2 pb-1 text-[10px] font-bold uppercase tracking-wider text-slate-400">Seguridad & Control</div>
+                <a href="{{ route('users.index') }}" class="flex items-center justify-between px-3 py-2.5 rounded-xl text-xs font-medium {{ request()->routeIs('users.*') ? 'bg-amber-500/15 text-amber-400 font-bold' : 'text-slate-300 hover:bg-slate-800' }}">
+                    <div class="flex items-center gap-3">
+                        <i data-lucide="users" class="w-4 h-4 text-indigo-400"></i>
+                        <span>Usuarios & Roles</span>
+                    </div>
+                    <span class="text-[9px] bg-indigo-500/20 text-indigo-300 font-bold px-1.5 py-0.5 rounded border border-indigo-500/30">RBAC</span>
+                </a>
+            </div>
+            @endcan
 
             <!-- Acciones y Modo Oscuro -->
             <div class="pt-2 border-t border-slate-800 space-y-2">

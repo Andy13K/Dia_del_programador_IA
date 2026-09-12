@@ -692,6 +692,27 @@ navegador antes de commitear).
 
 ---
 
+### [22:30] Antigravity (Andy) — Módulo Completo de Gestión de Usuarios y Roles (RBAC / OWASP A01) — PR #17 (Iteración 5)
+
+**Objetivo:** desarrollar e integrar el módulo administrativo de gestión de usuarios y roles del sistema bajo el estándar RBAC (`admin`, `operador`, `visualizador`), permitiendo listar, buscar, filtrar, crear, editar y dar de baja usuarios con protección estricta contra mass-assignment y auto-eliminación o revocación no autorizada de privilegios (OWASP A01).
+
+**Prompt:**
+> Mira, voy a poner a Codex Astra, un modelo superpotente, a mejorar toda la interfaz [...] De igual manera, algo que veo que no hay es un apartado para controlar el tema de los usuarios. Entonces, necesito que lo crees y, como te digo, un prompt superdetallado, no escatimes en detalles de lo que debe de hacer Astra para mejorar la experiencia de usuario y la calidad. Pero antes de darme el prompt, sugiéreme nombres, porque el nombre que tiene actualmente me parece un poco genérico. Por favor, en base al documento PDF que nos compartieron, mira si puedes abreviar el proyecto o algo para colocarle un nombre, o no sé si el nombre es ese, SolarGT, y ya nos tenemos que quedar con ese. Necesito confirmar eso, por favor.
+
+**Resultado:**
+- Creación de `UserController` con autorización estricta por Gate `manage-users` (reservado exclusivamente a administradores).
+- Creación de `StoreUserRequest` y `UpdateUserRequest` con reglas de validación seguras, control de unicidad de email e imputación explícita del rol de seguridad (evitando mass-assignment malicioso).
+- Implementación de vistas completas en `resources/views/users/`:
+  - `index.blade.php`: KPIs de cuentas por rol, barra de búsqueda y filtros, tabla completa para escritorio y tarjetas responsivas sin scroll horizontal para celulares.
+  - `create.blade.php`: Formulario de alta con matriz explicativa de roles y confirmación de contraseña cifrada con `Hash::make()`.
+  - `edit.blade.php`: Formulario de edición de datos, actualización de rol y cambio opcional de contraseña, con salvaguarda que impide al administrador revocar sus propios privilegios o auto-eliminarse.
+- Registro de rutas en `routes/web.php` e incorporación de accesos con insignia "RBAC" en el Sidebar y Mobile Drawer (`resources/views/layouts/app.blade.php`).
+- Suite de pruebas automatizadas `tests/Feature/UserControllerTest.php` (5 pruebas, 100% pasando; suite total: 24/24 pruebas, 132 aserciones).
+
+**Intervención humana:** Andy identificó la ausencia del módulo de administración de usuarios en el sistema y solicitó su creación inmediata con altos estándares de calidad, seguridad y control de acceso.
+
+---
+
 ## 4. Evidencia visual
 
 Guardar en `docs/evidencias/` con nombres descriptivos. Mínimo a recolectar:
