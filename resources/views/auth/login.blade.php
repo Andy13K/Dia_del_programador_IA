@@ -3,7 +3,7 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Iniciar Sesión — Sistema Solar Guatemala</title>
+    <title>Iniciar Sesión — K'in Solar Guatemala</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -32,11 +32,11 @@
                 </div>
             </div>
             <h1 class="text-2xl font-black tracking-tight text-white">
-                Solar<span class="text-amber-400">GT</span>
-                <span class="text-xs font-semibold px-2 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">Nube</span>
+                K'in<span class="text-amber-400">Solar</span>
+                <span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 tracking-wider ml-1">GUATEMALA</span>
             </h1>
             <p class="text-xs text-slate-400 max-w-xs mx-auto">
-                Sistema Nacional de Registro y Monitoreo de Generación Solar en los 22 Departamentos
+                Plataforma Nacional de Registro y Monitoreo Fotovoltaico en los 22 Departamentos
             </p>
         </div>
 

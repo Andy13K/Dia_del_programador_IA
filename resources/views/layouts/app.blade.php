@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="csrf-token" content="{{ csrf_token() }}">
-    <title>{{ $title ?? 'Monitoreo Solar' }} — Sistema Nacional de Generación Solar Guatemala</title>
+    <title>{{ $title ?? 'Monitoreo Solar' }} — K'in Solar Guatemala</title>
     
     <!-- Favicon -->
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23F59E0B'><path d='M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41M12 7a5 5 0 100 10 5 5 0 000-10z'/></svg>">
@@ -85,11 +85,11 @@
                     </div>
                 </div>
                 <div>
-                    <span class="text-base font-bold tracking-tight text-white flex items-center gap-1.5">
-                        Solar<span class="text-amber-400">GT</span>
-                        <span class="text-[9px] uppercase tracking-wider px-1.5 py-0.5 rounded bg-emerald-500/20 text-emerald-300 font-semibold border border-emerald-500/30">Nube</span>
+                    <span class="text-base font-black tracking-tight text-white flex items-center gap-1.5 leading-none">
+                        K'in<span class="text-amber-400">Solar</span>
+                        <span class="text-[9px] uppercase tracking-wider px-1.5 py-0.5 rounded bg-emerald-500/20 text-emerald-300 font-bold border border-emerald-500/30">GT</span>
                     </span>
-                    <span class="text-[11px] text-slate-400 block -mt-0.5 font-medium">Monitoreo 22 Dptos</span>
+                    <span class="text-[10px] text-slate-400 block tracking-wider uppercase font-semibold mt-1">Guatemala • 22 Deptos</span>
                 </div>
             </a>
         </div>
@@ -230,7 +230,7 @@
                             <i data-lucide="sun" class="w-3.5 h-3.5 text-amber-400"></i>
                         </div>
                     </div>
-                    <span class="text-sm font-bold text-slate-900 dark:text-white">Solar<span class="text-amber-500">GT</span></span>
+                    <span class="text-sm font-black text-slate-900 dark:text-white">K'in<span class="text-amber-500">Solar</span></span>
                 </a>
 
                 <div class="hidden sm:block min-w-0">
@@ -392,8 +392,8 @@
                     </div>
                 </div>
                 <div>
-                    <span class="text-sm font-bold text-white tracking-tight">Solar<span class="text-amber-400">GT</span></span>
-                    <span class="text-[10px] uppercase font-semibold text-emerald-400 block -mt-0.5">Menú Completo</span>
+                    <span class="text-sm font-black text-white tracking-tight leading-none">K'in<span class="text-amber-400">Solar</span></span>
+                    <span class="text-[9px] uppercase font-bold text-emerald-400 block tracking-wider mt-0.5">Guatemala</span>
                 </div>
             </div>
             <button type="button" onclick="closeMobileDrawer()" class="p-2 text-slate-400 hover:text-white rounded-lg active:scale-95 transition" aria-label="Cerrar Menú">
